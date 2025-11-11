@@ -1,0 +1,5 @@
+{
+  "name": "Supermarket AI Management System",
+  "description": "An integrated system for supermarket management using AI, featuring modules for Cashier (POS), Dashboard, Inventory, and HR. It provides smart analytics, revenue tracking, and employee management with a bilingual interface (Arabic/English).",
+  "requestFramePermissions": []
+}
